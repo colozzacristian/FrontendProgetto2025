@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Verifica Matematica",
+    "date": "2025-05-15",
+    "time": "08:00",
+    "type": "exam",
+    "subject": "Matematica",
+    "description": "Verifica su equazioni di secondo grado"
+  },
+  {
+    "id": 2,
+    "title": "Consegna Tesina",
+    "date": "2025-05-20",
+    "time": "14:00",
+    "type": "assignment",
+    "subject": "Storia",
+    "description": "Consegna tesina sulla Seconda Guerra Mondiale"
+  },
+  {
+    "id": 3,
+    "title": "Riunione Genitori",
+    "date": "2025-05-22",
+    "time": "17:00",
+    "type": "meeting",
+    "description": "Colloquio con i docenti"
+  },
+    {
+    "id": 10,
+    "title": "Consegna Tesina",
+    "date": "2025-05-25",
+    "time": "14:00",
+    "type": "assignment",
+    "subject": "Storia",
+    "description": "Consegna tesina sulla Seconda Guerra Mondiale"
+  },
+  {
+    "id": 4,
+    "title": "Gita Scolastica",
+    "date": "2025-05-25",
+    "time": "07:30",
+    "type": "event",
+    "description": "Visita al Museo della Scienza"
+  },
+    {
+    "id": 11,
+    "title": "Bisso interrogato in JA",
+    "date": "2025-05-25",
+    "time": "07:30",
+    "type": "exam",
+    "subject": "JA",
+    "description": "JAAAA"
+  },
+  {
+    "id": 15,
+    "title": "Bisso interrogato in JA",
+    "date": "2025-05-30",
+    "time": "07:30",
+    "type": "exam",
+    "subject": "JA",
+    "description": "JAAAA"
+  },
+  {
+    "id": 5,
+    "title": "Interrogazione Inglese",
+    "date": "2025-05-24",
+    "time": "10:00",
+    "type": "exam",
+    "subject": "Inglese",
+    "description": "Interrogazione su Shakespeare"
+  }
+]

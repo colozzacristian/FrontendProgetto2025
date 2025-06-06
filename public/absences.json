@@ -1,0 +1,201 @@
+{
+  "registro": [
+    {
+      "id": 1,
+      "tipo": "assenza",
+      "data": "2023-11-01",
+      "motivazione": "salute",
+      "dettaglio_motivazione": "Visita dentistica d'urgenza",
+      "giustificato": true,
+      "documentazione": "ricetta_dentista.pdf",
+      "minuti_persi": 480
+    },
+    {
+      "id": 2,
+      "tipo": "ritardo",
+      "data": "2023-11-02",
+      "motivazione": "trasporti",
+      "dettaglio_motivazione": "Sciopero autobus",
+      "giustificato": true,
+      "ora_entrata": "09:35",
+      "minuti_persi": 65
+    },
+    {
+      "id": 3,
+      "tipo": "uscita",
+      "data": "2023-11-03",
+      "motivazione": "sport",
+      "dettaglio_motivazione": "Partita di pallavolo regionale",
+      "ora_uscita": "13:15",
+      "giustificato": true,
+      "minuti_persi": 225
+    },
+    {
+      "id": 4,
+      "tipo": "assenza",
+      "data": "2023-11-04",
+      "motivazione": "familiare",
+      "dettaglio_motivazione": "Compleanno nonno",
+      "giustificato": false,
+      "minuti_persi": 480
+    },
+    {
+      "id": 5,
+      "tipo": "ritardo",
+      "data": "2023-11-05",
+      "motivazione": "altro",
+      "dettaglio_motivazione": "Allarme antifurto casa",
+      "ora_entrata": "10:00",
+      "documentazione": "denuncia_carabinieri.pdf",
+      "minuti_persi": 90
+    },
+    {
+      "id": 6,
+      "tipo": "assenza",
+      "data": "2023-11-06",
+      "motivazione": "salute",
+      "dettaglio_motivazione": "Influenza gastrointestinale",
+      "giustificato": true,
+      "minuti_persi": 480
+    },
+    {
+      "id": 7,
+      "tipo": "ritardo",
+      "data": "2023-11-06",
+      "motivazione": "salute",
+      "dettaglio_motivazione": "Rientro dopo visita medica",
+      "giustificato": true,
+      "ora_entrata": "11:20",
+      "minuti_persi": 200
+    },
+    {
+      "id": 8,
+      "tipo": "uscita",
+      "data": "2023-11-07",
+      "motivazione": "familiare",
+      "dettaglio_motivazione": "Fratello ricoverato",
+      "ora_uscita": "10:45",
+      "giustificato": true,
+      "documentazione": "certificato_ospedale.pdf",
+      "minuti_persi": 375
+    },
+    {
+      "id": 9,
+      "tipo": "ritardo",
+      "data": "2023-11-08",
+      "motivazione": "sport",
+      "dettaglio_motivazione": "Allenamento pre-gara",
+      "ora_entrata": "08:50",
+      "giustificato": false,
+      "minuti_persi": 20
+    },
+    {
+      "id": 10,
+      "tipo": "assenza",
+      "data": "2023-11-09",
+      "motivazione": "altro",
+      "dettaglio_motivazione": "Problemi personali",
+      "giustificato": false,
+      "minuti_persi": 480
+    },
+    {
+      "id": 11,
+      "tipo": "ritardo",
+      "data": "2023-11-10",
+      "motivazione": "trasporti",
+      "dettaglio_motivazione": "Guasto al treno",
+      "ora_entrata": "09:15",
+      "giustificato": true,
+      "minuti_persi": 45
+    },
+    {
+      "id": 12,
+      "tipo": "uscita",
+      "data": "2023-11-13",
+      "motivazione": "salute",
+      "dettaglio_motivazione": "Mal di testa persistente",
+      "ora_uscita": "14:00",
+      "giustificato": true,
+      "minuti_persi": 120
+    },
+    {
+      "id": 13,
+      "tipo": "assenza",
+      "data": "2023-11-14",
+      "motivazione": "sport",
+      "dettaglio_motivazione": "Raduno nazionale atletica",
+      "giustificato": true,
+      "documentazione": "convocazione_sportiva.pdf",
+      "minuti_persi": 480
+    },
+    {
+      "id": 14,
+      "tipo": "ritardo",
+      "data": "2023-11-15",
+      "motivazione": "familiare",
+      "dettaglio_motivazione": "Accompagnamento nonna dal medico",
+      "ora_entrata": "09:30",
+      "giustificato": true,
+      "minuti_persi": 60
+    },
+    {
+      "id": 15,
+      "tipo": "assenza",
+      "data": "2023-11-16",
+      "motivazione": "salute",
+      "dettaglio_motivazione": "Virus intestinale",
+      "giustificato": true,
+      "minuti_persi": 480
+    },
+    {
+      "id": 16,
+      "tipo": "ritardo",
+      "data": "2023-11-16",
+      "motivazione": "salute",
+      "dettaglio_motivazione": "Rientro dopo guarigione",
+      "ora_entrata": "10:45",
+      "giustificato": false,
+      "minuti_persi": 165
+    },
+    {
+      "id": 17,
+      "tipo": "uscita",
+      "data": "2023-11-17",
+      "motivazione": "altro",
+      "dettaglio_motivazione": "Colloquio lavoro part-time",
+      "ora_uscita": "12:30",
+      "giustificato": false,
+      "minuti_persi": 210
+    },
+    {
+      "id": 18,
+      "tipo": "assenza",
+      "data": "2023-11-20",
+      "motivazione": "familiare",
+      "dettaglio_motivazione": "Lutto familiare",
+      "giustificato": true,
+      "minuti_persi": 480
+    },
+    {
+      "id": 19,
+      "tipo": "ritardo",
+      "data": "2023-11-21",
+      "motivazione": "sport",
+      "dettaglio_motivazione": "Gara di nuoto mattutina",
+      "ora_entrata": "11:00",
+      "giustificato": true,
+      "minuti_persi": 150
+    },
+    {
+      "id": 20,
+      "tipo": "uscita",
+      "data": "2023-11-22",
+      "motivazione": "salute",
+      "dettaglio_motivazione": "Visita oculistica programmata",
+      "ora_uscita": "15:00",
+      "giustificato": true,
+      "documentazione": "appuntamento_oculista.pdf",
+      "minuti_persi": 60
+    }
+  ]
+}
